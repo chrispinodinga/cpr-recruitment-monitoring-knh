@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Created by: Chrispin O. Oyieng’">
-<meta name="dcterms.date" content="2026-12-29">
+<meta name="dcterms.date" content="2026-12-30">
 
 <title>CPR Knowledge, Attitude and Practice</title>
 <style>
@@ -38,38 +38,53 @@ margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
 <p class="subtitle">Recruitment Monitoring Dashboard</p>
 <p class="author">Created by: Chrispin O. Oyieng’</p>
 
-<p class="date">2026-12-29</p>
+<p class="date">2026-12-30</p>
 </header>
 
 
-<script id="counts" type="application/json">{"phase":[{"main":false,"funnel":[42,35,28,21,21],"submitted":21,"target":null,"gap":null,"ct":[{"label":"Nurses","frame":281,"screen":6,"elig":5,"yes":4,"done":3,"goal":150,"gap":147},{"label":"Residents","frame":70,"screen":6,"elig":5,"yes":4,"done":3,"goal":37,"gap":34},{"label":"Consultants","frame":24,"screen":6,"elig":5,"yes":4,"done":3,"goal":13,"gap":10},{"label":"Medical officer interns","frame":17,"screen":6,"elig":5,"yes":4,"done":3,"goal":9,"gap":6},{"label":"Medical officers","frame":13,"screen":6,"elig":5,"yes":4,"done":3,"goal":7,"gap":4},{"label":"Clinical officer interns","frame":6,"screen":6,"elig":5,"yes":4,"done":3,"goal":3,"gap":0},{"label":"Clinical officers","frame":2,"screen":6,"elig":5,"yes":4,"done":3,"goal":1,"gap":0}],"ki":[{"label":"Ward in-charge nurses","goal":2,"potential":0,"yes":0,"ready":0,"audio":0,"no":0,"unknown":0},{"label":"Senior medical officers","goal":2,"potential":2,"yes":2,"ready":2,"audio":2,"no":0,"unknown":0},{"label":"Physician consultants","goal":2,"potential":4,"yes":3,"ready":3,"audio":3,"no":0,"unknown":0},{"label":"Registered nurses","goal":2,"potential":4,"yes":3,"ready":3,"audio":3,"no":0,"unknown":0}],"work":[7,0,0,21,0,0,0],"issues":[0,0,0,0,0,0,0,14,0,0,0,0,0],"ev":[21,21,21],"unknown":[0,0,0],"fl":[0,0,0],"denom":[21,21,0],"unassigned":0},{"main":true,"funnel":[225,219,212,205,165],"submitted":166,"target":220,"gap":55,"ct":[{"label":"Nurses","frame":281,"screen":134,"elig":134,"yes":133,"done":106,"goal":150,"gap":44},{"label":"Residents","frame":70,"screen":40,"elig":39,"yes":38,"done":29,"goal":37,"gap":8},{"label":"Consultants","frame":24,"screen":19,"elig":18,"yes":17,"done":14,"goal":13,"gap":0},{"label":"Medical officer interns","frame":17,"screen":13,"elig":12,"yes":11,"done":7,"goal":9,"gap":2},{"label":"Medical officers","frame":13,"screen":10,"elig":9,"yes":8,"done":6,"goal":7,"gap":1},{"label":"Clinical officer interns","frame":6,"screen":6,"elig":5,"yes":4,"done":3,"goal":3,"gap":0},{"label":"Clinical officers","frame":2,"screen":3,"elig":2,"yes":1,"done":1,"goal":1,"gap":0}],"ki":[{"label":"Ward in-charge nurses","goal":2,"potential":9,"yes":3,"ready":3,"audio":2,"no":1,"unknown":0},{"label":"Senior medical officers","goal":2,"potential":4,"yes":3,"ready":2,"audio":2,"no":1,"unknown":0},{"label":"Physician consultants","goal":2,"potential":17,"yes":10,"ready":9,"audio":7,"no":2,"unknown":1},{"label":"Registered nurses","goal":2,"potential":124,"yes":77,"ready":61,"audio":65,"no":11,"unknown":1}],"work":[6,18,20,166,16,17,11],"issues":[1,0,1,0,1,0,2,32,0,0,2,0,0],"ev":[162,162,160],"unknown":[1,1,1],"fl":[5,5,7],"denom":[162,161,166],"unassigned":0}],"source":"demo","stamp":"29 Dec 2026, 20:31 EAT"}</script>
+<!-- Setup | Targets, dictionary and read-only data access -->
+<!-- Validation | Record keys and study phases -->
+<!-- Indicators | Consent, survey submission, cadre allocation, KII and review -->
+<!-- Reconciliation | Independent checks on the synthetic fixture -->
+<!-- Import | Calculate each phase independently and retain aggregates only -->
+<script id="counts" type="application/json">{"phase":[{"timing":[145,493,703],"valid":21,"statusOnly":0,"timeOnly":0,"main":false,"funnel":[42,35,28,21,21],"submitted":21,"target":22,"gap":1,"ct":[{"label":"Nurses","frame":281,"screen":6,"elig":5,"yes":4,"done":3,"goal":150,"open":0,"gap":147},{"label":"Residents","frame":70,"screen":6,"elig":5,"yes":4,"done":3,"goal":37,"open":0,"gap":34},{"label":"Consultants","frame":24,"screen":6,"elig":5,"yes":4,"done":3,"goal":13,"open":0,"gap":10},{"label":"Medical officer interns","frame":17,"screen":6,"elig":5,"yes":4,"done":3,"goal":9,"open":0,"gap":6},{"label":"Medical officers","frame":13,"screen":6,"elig":5,"yes":4,"done":3,"goal":7,"open":0,"gap":4},{"label":"Clinical officer interns","frame":6,"screen":6,"elig":5,"yes":4,"done":3,"goal":3,"open":0,"gap":0},{"label":"Clinical officers","frame":2,"screen":6,"elig":5,"yes":4,"done":3,"goal":1,"open":0,"gap":0}],"ki":[{"label":"Ward in-charge nurses","potential":0,"marked":0,"yes":0},{"label":"Senior medical officers","potential":2,"marked":2,"yes":2},{"label":"Physician consultants","potential":4,"marked":4,"yes":3},{"label":"Registered nurses","potential":4,"marked":4,"yes":3}],"work":[7,0,0,21,0,0,0],"issues":[0,0,0,0,0,0,0,14,0,0,0,0,0],"ev":[21,21,21],"unknown":[0,0,0],"fl":[0,0,0,0],"denom":[21,21,21,0],"unassigned":0,"reference":493},{"timing":[517,689.5,818],"valid":166,"statusOnly":0,"timeOnly":0,"main":true,"funnel":[225,219,212,205,165],"submitted":166,"target":220,"gap":55,"ct":[{"label":"Nurses","frame":281,"screen":134,"elig":134,"yes":133,"done":106,"goal":150,"open":26,"gap":44},{"label":"Residents","frame":70,"screen":40,"elig":39,"yes":38,"done":29,"goal":37,"open":6,"gap":8},{"label":"Consultants","frame":24,"screen":19,"elig":18,"yes":17,"done":14,"goal":13,"open":2,"gap":0},{"label":"Medical officer interns","frame":17,"screen":13,"elig":12,"yes":11,"done":7,"goal":9,"open":3,"gap":2},{"label":"Medical officers","frame":13,"screen":10,"elig":9,"yes":8,"done":6,"goal":7,"open":1,"gap":1},{"label":"Clinical officer interns","frame":6,"screen":6,"elig":5,"yes":4,"done":3,"goal":3,"open":0,"gap":0},{"label":"Clinical officers","frame":2,"screen":3,"elig":2,"yes":1,"done":1,"goal":1,"open":0,"gap":0}],"ki":[{"label":"Ward in-charge nurses","goal":2,"potential":9,"marked":8,"yes":3,"waiting":1,"done":0,"declined":1,"unable":1,"blank":0},{"label":"Senior medical officers","goal":2,"potential":4,"marked":3,"yes":3,"waiting":1,"done":1,"declined":0,"unable":0,"blank":0},{"label":"Physician consultants","goal":2,"potential":17,"marked":14,"yes":10,"waiting":2,"done":2,"declined":1,"unable":1,"blank":3},{"label":"Registered nurses","goal":2,"potential":124,"marked":99,"yes":77,"waiting":10,"done":11,"declined":10,"unable":9,"blank":21}],"work":[6,18,20,166,16,17,11],"issues":[1,0,1,0,1,0,2,32,0,0,2,0,0],"ev":[162,162,160],"unknown":[1,1,1],"fl":[5,5,3,7],"denom":[162,161,166,166],"unassigned":0,"reference":493}],"source":"demo","stamp":"30 Dec 2026, 13:45 EAT"}</script>
 <style>
-:root{--ink:#122e48;--teal:#00736e;--sub:#486176;--rule:#dae4ea;--paper:#f2f6f8;--ochre:#924811}
+:root{--ink:#172447;--teal:#304EC0;--sub:#486176;--rule:#dae4ea;--paper:#F4F7FD;--ochre:#924811}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
 header#title-block-header{display:none}#test{background:#ffedbf;color:#623407;font-size:14px;text-align:center;padding:6px;font-weight:700}
-.wrap{width:min(1440px,94%);margin:auto}header.hero{background:#102c47;color:white;text-align:center;padding:21px 0 18px;border-bottom:4px solid #22b3a3}
-h1,h2,h3,p{margin:0}h1{font-size:29px;line-height:1.22;text-wrap:balance}h1 span{display:block;font-size:calc(1em - 2pt);color:#a7eee3;margin:4px 0 12px}.hero p{font-size:14px}
-.flex,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.meta{padding:15px 0;font-size:14px}
+.wrap{width:min(1440px,94%);margin:auto}header.hero{background:#172447;color:white;text-align:center;padding:21px 0 18px;border-bottom:4px solid #91C7FF}
+h1,h2,h3,p{margin:0}h1{font-size:29px;line-height:1.22;text-wrap:balance}h1 span{display:block;font-size:calc(1em - 2pt);color:#91C7FF;margin:4px 0 12px}.hero p{font-size:14px}
+.flex,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.phase{order:-1}#time{margin-left:auto}.meta{padding:15px 0;font-size:14px}
 button,select,input{font:inherit;color:inherit;background:white;border:1px solid #c7d6df;border-radius:6px;padding:8px 12px;cursor:pointer;max-width:100%}
 button{font-weight:600}button:hover,select:hover{border-color:var(--teal)}button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
 nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;align-items:stretch}nav button{padding:12px 5px}
 .phase{display:flex;background:white;border:1px solid var(--rule);padding:3px;border-radius:8px}.phase button{border:0}
 .cards,.split{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:18px 0}.split{grid-template-columns:1.45fr 1fr}
-section,.card{background:white;border:1px solid var(--rule);border-radius:8px;padding:20px;min-width:0;margin:16px 0;box-shadow:0 2px 4px #102c4706}
-.card,.split section{margin:0}.card{padding:16px;border-top:3px solid #15847d;display:flex;flex-direction:column;justify-content:space-between;gap:6px}
+section,.card{background:white;border:1px solid var(--rule);border-radius:8px;padding:20px;min-width:0;margin:16px 0;box-shadow:0 2px 4px #17244706}
+.card,.split section{margin:0}.card{padding:16px;border-top:3px solid #304EC0;display:flex;flex-direction:column;justify-content:space-between;gap:6px}
 .card:last-child{border-color:#eccda9;border-top-color:#be722f;background:#fffbf5}.card:last-child strong{color:var(--ochre)}
 .card strong{font-size:33px;line-height:1.2}.card b{font-size:14px;min-height:41px}.muted,small,details{color:var(--sub);font-size:14px}
 h2{font-size:20px;margin-bottom:6px}h3{font-size:16px;margin:16px 0 6px}.scroll{overflow:auto;margin-top:12px}
-table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:11px 10px;border-bottom:1px solid var(--rule);white-space:nowrap}th{background:#eaf1f5;white-space:normal}tfoot{font-weight:bold;background:#edf7f5}
-tr:hover td{background:#f1f8f8}th button{padding:0;border:0;background:none;text-align:left}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:11px 10px;border-bottom:1px solid var(--rule);white-space:nowrap}th{background:#eaf1f5;white-space:normal}tfoot{font-weight:bold;background:#EBF1FF}
+tr:hover td{background:#F4F7FD}th button{padding:0;border:0;background:none;text-align:left}
 .track{height:10px;background:#e8eef2;border-radius:3px;overflow:hidden;margin-top:5px;min-width:110px}.track div{background:var(--teal);height:100%}
 .stage{display:grid;grid-template-columns:135px 1fr 112px;gap:12px;align-items:center;margin:19px 0;font-weight:600;font-size:14px}.stage .track{margin:0;height:21px;min-width:0}
-.stage:last-child .track div{background:#133755}.stage span:last-child{text-align:right}
+.stage:last-child .track div{background:#172447}.stage span:last-child{text-align:right}
 .pie{height:174px;width:174px;display:block;margin:12px auto}.legend{display:flex;gap:8px;align-items:center;padding:5px 0}.legend b{margin-left:auto}.dot{height:11px;width:11px;border-radius:50%}
 details{margin-top:13px}summary{font-weight:600;cursor:pointer;color:var(--teal)}details p,.muted{margin-top:7px}.badge{background:#fff0dc;color:#824115;font-weight:650;border-radius:4px;padding:4px 8px}.ok{color:#00675d;background:#ddf5ed}
 #body{padding-bottom:26px}.strip{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:14px 0}.strip strong{font-size:22px;margin-right:5px;color:var(--teal)}
 @media(max-width:1060px){.cards{grid-template-columns:repeat(3,1fr)}nav{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}}
-@media(max-width:640px){.cards{grid-template-columns:1fr 1fr;gap:7px}h1{font-size:21px}.hero p,nav button{font-size:13px}section,.card{padding:12px}.card strong{font-size:26px}.stage{grid-template-columns:92px 1fr 94px;gap:5px;font-size:13px}.meta{gap:8px}.scroll td:first-child,.scroll th:first-child{position:sticky;left:0;background:#f4f8fa;white-space:normal;min-width:102px;max-width:135px;z-index:1}th,td{padding:9px 7px;font-size:13px}.phase{width:100%}.phase button{flex:1}input{width:100%}}
+@media(max-width:640px){.cards{grid-template-columns:1fr 1fr;gap:7px}h1{font-size:21px}.hero p,nav button{font-size:13px}section,.card{padding:12px}.card strong{font-size:26px}.stage{grid-template-columns:92px 1fr 94px;gap:5px;font-size:13px}.meta{gap:8px} .scroll td:first-child,.scroll th:first-child{position:sticky;left:0;background:#f4f8fa;white-space:normal;min-width:102px;max-width:135px;z-index:1}th,td{padding:9px 7px;font-size:13px}.phase{width:100%}.phase button{flex:1}input{width:100%}}
+button:focus-visible,summary:focus-visible{outline:3px solid #ae610c;outline-offset:2px}
+.tbl-name{display:none}.cards .card b{min-height:44px}.stage{grid-template-columns:minmax(138px,1fr) 2fr 120px}
+@media(max-width:1280px){
+.scroll{overflow:visible}table,tbody,tr,td,tfoot{display:block}thead{display:none}tr{margin-bottom:10px;border:1px solid var(--rule);border-radius:7px;overflow:hidden}
+.scroll tr td,.scroll tr td:first-child{position:static;min-width:0;max-width:none;white-space:normal;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;align-items:center;text-align:right;overflow-wrap:anywhere}
+.scroll tr td:first-child{display:block;background:#e8efff;text-align:left;font-size:15px;font-weight:bold;color:var(--ink)}.tbl-name{display:block;text-align:left;color:var(--sub)}.scroll td:first-child .tbl-name{display:none}
+.track{min-width:0}.scroll .track{grid-column:2}.scroll .badge{justify-self:end}.scroll table{table-layout:fixed}.scroll .mobile-sort{display:block}
+}
+@media(max-width:640px){.stage{grid-template-columns:1fr 104px;margin:15px 0}.stage .track{grid-row:2;grid-column:1/-1;height:10px}.phase{flex-basis:100%}.phase button{min-height:44px}.meta{font-size:13px}#time{margin-left:0}.legend{flex-wrap:wrap}.card b{font-size:13px}nav button{padding:9px 4px}.card small{font-size:13px}.card{min-width:0;overflow-wrap:anywhere}}
+.order-select{display:none}@media(max-width:1280px){.order-select{display:block;width:100%;min-height:44px}}
 </style>
 <div id="test">Demonstration — Simulated Data</div>
 <header class="hero"><div class="wrap"><h1>CPR Knowledge, Attitude and Practice<span>Recruitment Monitoring Dashboard</span></h1>
@@ -77,7 +92,7 @@ details{margin-top:13px}summary{font-weight:600;cursor:pointer;color:var(--teal)
 <div class="wrap">
 <div class="flex meta"><div><b>Created by: Chrispin O. Oyieng&#39;</b><br><b>For: Dr. Mary Gitau &amp; Dr. Samira Anwar</b></div>
 <div id="time"></div><div class="phase" aria-label="Study phase"><button data-i="1">Main study</button><button data-i="0">Pretest</button></div></div>
-<nav aria-label="Dashboard sections"><button>Recruitment overview</button><button>Cadre-specific targets</button><button>Qualitative recruitment</button><button>Survey completion &amp; quality</button></nav>
+<nav aria-label="Dashboard sections"><button>Recruitment overview</button><button>Cadre-specific targets</button><button>Qualitative recruitment: KII Consent</button><button>Survey Follow-up &amp; Data Quality</button></nav>
 <div id="body"></div></div>
 <script>
 (()=>{
@@ -86,12 +101,12 @@ let phase=1,tab=0,d,sort=0,dir=1
 const pct=(a,b)=>b?(100*a/b).toFixed(1)+'%':'N/A',ratio=(a,b)=>b?a+'/'+b+' ('+pct(a,b)+')':'N/A'
 const bar=(n,t)=>'<div class="track" title="'+n+' / '+t+'"><div style="width:'+(t?Math.min(100,n*100/t):0)+'%"></div></div>'
 const panel=(h,v)=>'<section><h2>'+h+'</h2>'+v+'</section>',note=t=>'<p class="muted">'+t+'</p>',key=(h,t)=>'<details><summary>'+h+'</summary><p>'+t+'</p></details>'
-const tbl=(cols,rows,total)=>'<div class="scroll" tabindex="0"><table><thead><tr>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody>'+(total?'<tfoot><tr>'+total.map(v=>'<td>'+v+'</td>').join('')+'</tr></tfoot>':'')+'</table></div>'
+const tbl=(cols,rows,total)=>'<div class="scroll" tabindex="0"><table><thead><tr>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((v,j)=>'<td><span class="tbl-name">'+cols[j].replace(/<[^>]+>/g,'').replace(/[↑↓↕]/g,'')+'</span>'+v+'</td>').join('')+'</tr>').join('')+'</tbody>'+(total?'<tfoot><tr>'+total.map((v,j)=>'<td><span class="tbl-name">'+cols[j].replace(/<[^>]+>/g,'').replace(/[↑↓↕]/g,'')+'</span>'+v+'</td>').join('')+'</tr></tfoot>':'')+'</table></div>'
 const sum=(rows,k)=>rows.reduce((a,r)=>a+r[k],0)
 const cards=(rows)=>'<div class="cards">'+rows.map(([h,n,t])=>'<div class="card"><b>'+h+'</b><strong>'+n+'</strong><small>'+t+'</small></div>').join('')+'</div>'
 const tag=(n)=>'<span class="badge '+(n?'':'ok')+'">'+n+'</span>'
 function pie(vals,labels){
- const colors=['#00736e','#274f77','#cb8232','#899eae'],total=vals.reduce((a,b)=>a+b,0)
+ const colors=['#304EC0','#6495CE','#cb8232','#899eae'],total=vals.reduce((a,b)=>a+b,0)
  let angle=0
  const point=a=>[90+87*Math.sin(a),90-87*Math.cos(a)].join(' ')
  return (total?'<svg class="pie" viewBox="0 0 180 180" role="img" aria-label="Survey status">'+vals.map((v,i)=>{
@@ -102,53 +117,61 @@ function pie(vals,labels){
 }
 function overview(){
  const [s,e,c,i,r]=d.funnel,w=d.work
- body.innerHTML=cards([['Screened',s,'Eligibility assessed'],['Eligible',e,pct(e,s)+' of screened'],['Quantitative consent',c,pct(c,e)+' of eligible'],['Invitations issued',i,pct(i,c)+' of consenting'],['Submitted',d.submitted,d.main?ratio(d.submitted,d.target)+' of target':'Questionnaires'],['Outstanding recruitment',d.gap??'N/A',d.main?'Sum of cadre gaps':'No pretest quota']])+
- '<div class="split">'+panel('Recruitment cascade',note('Each percentage uses the preceding stage. Bars use all screened records.')+d.funnel.map((v,j)=>'<div class="stage"><span>'+['Screened','Eligible','Consented','Invited','Submitted'][j]+'</span>'+bar(v,s)+'<span>'+ratio(v,d.funnel[j?j-1:0])+'</span></div>').join('')+note('Only submissions with an invitation date enter the final cascade step. Submissions without an invitation date: '+d.issues[4]+'.'))+
- panel('Questionnaire status',note('Active quantitative consentees and submissions (n = '+(w[0]+w[1]+w[2]+w[3])+')')+pie([w[3],w[2],w[1],w[0]],['Submitted','In progress','Not started','Awaiting invitation']))+'</div>'+
- panel('Recruitment by cadre',d.ct.map(v=>'<div class="stage"><span>'+v.label+'</span>'+bar(v.done,d.main?v.goal:Math.max(...d.ct.map(t=>t.done)))+'<span>'+(d.main?ratio(v.done,v.goal):v.done)+'</span></div>').join('')+note(d.main?'Each cadre has its own allocation. Surplus submissions cannot fill another cadre’s shortfall.':'Bars are scaled to the largest observed pretest count.'))+
- key('Counting rules','Screened records have an eligibility decision. Only eligible records with affirmative quantitative consent and no refusal can count as submitted. Submission requires questionnaire status 2 and excludes withdrawals. Closed incomplete records are not awaiting contact. Each record is counted once.')
+ body.innerHTML=cards([['Screened',s,'Eligibility assessed'],['Eligible',e,ratio(e,s)+' screened'],['Quantitative consent',c,ratio(c,e)+' eligible'],['Invitations issued',i,ratio(i,c)+' consenting'],['Survey Completed and Submitted',d.submitted,ratio(d.submitted,d.target)+' of target'],['Outstanding recruitment',d.gap,d.main?'Across all cadre quotas':'Pretest target: 22']])+
+ '<div class="split">'+panel('Recruitment cascade',note('Percentages use the previous stage. Bars show the share of screened records.')+d.funnel.map((v,j)=>'<div class="stage"><span>'+['Screened','Eligible','Consented','Invited','Survey completed and submitted'][j]+'</span>'+bar(v,s)+'<span>'+ratio(v,d.funnel[j?j-1:0])+'</span></div>').join('')+note('Confirmed submissions without an invitation date: '+d.issues[4]+'. These count towards recruitment but not the invitation cascade.'))+
+ panel('Questionnaire status',note('Open questionnaires and confirmed submissions')+pie([w[3],w[2],w[1],w[0]],['Completed and submitted','In progress','Not started','Invitation pending'])+note('Complete status only: '+d.statusOnly+'. These forms need a survey timestamp before counting towards the target.'))+'</div>'+
+ panel('Recruitment by professional cadre',d.ct.map(v=>'<div class="stage"><span>'+v.label+'</span>'+bar(v.done,d.main?v.goal:Math.max(...d.ct.map(t=>t.done)))+'<span>'+(d.main?ratio(v.done,v.goal):v.done)+'</span></div>').join('')+note(d.main?'Each cadre has its own allocation. Extra surveys in one cadre do not reduce another cadre’s shortfall.':'Overall pretest target: 22. No separate cadre targets.'))+
+ key('How we count recruitment','Each record counts once in its own study phase. Screening requires an eligibility decision. We count a survey when an eligible participant consents to the questionnaire, REDCap marks it complete and a survey submission time is present. Withdrawals do not count. Closed, incomplete records are not awaiting contact. We assess each outcome separately for missing answers.')
 }
 function targets(){
- body.innerHTML=panel('Recruitment by professional cadre',note(d.main?'Achievement compares submitted questionnaires with each cadre’s target.':'Pretest counts only. No pretest allocations have been specified.')+'<div class="strip"><input id="search" type="search" aria-label="Search cadres" placeholder="Search cadres"><label><input type="checkbox" id="gaps" style="width:auto"> Below target only</label></div><div id="grid"></div>'+note('Overall includes all cadres regardless of the filter. Submissions without an assigned cadre: '+d.unassigned+'.')+key('How is the shortfall calculated?','For each cadre, subtract submissions from the target and count only positive gaps. Overall achievement uses all assigned submissions, including those above quota.'))
+ body.innerHTML=panel('Recruitment by professional cadre',note(d.main?'The overall numerical gap is '+Math.max(0,d.target-d.submitted)+'. Meeting each allocation requires '+d.gap+' more completed surveys.':'Pretest progress: '+ratio(d.submitted,22)+'. No cadre quotas apply.')+'<div class="strip"><input id="search" type="search" aria-label="Search cadres" placeholder="Search cadres"><label><input type="checkbox" id="gaps" style="width:auto"> Below target only</label></div><div id="grid"></div>'+note('Overall includes all assigned cadres. Unassigned completions: '+d.unassigned+'.')+(d.main?'<details><summary>Sampling frame and allocation</summary>'+tbl(['Cadre','Eligible workforce','Target'],d.ct.map(v=>[v.label,v.frame,v.goal]),['Overall',sum(d.ct,'frame'),d.target])+note('The sampling frame is the workforce used to allocate the sample, not a count of screened participants.')+'</details>':'')+key('What counts as an open invitation?','An invitation has been issued, the survey is not complete and follow-up remains active. Forms marked complete without a timestamp need verification, not further reminders.'))
  $('gaps').parentElement.hidden=!d.main
+ let cols=d.main?['label','goal','done','pct','gap','open']:['label','done','open']
+ if(sort>=cols.length)sort=0
+ const choice=document.createElement('select')
+ choice.className='order-select'
+ choice.setAttribute('aria-label','Sort cadres')
+ $('search').parentElement.appendChild(choice)
+ choice.onchange=()=>{sort=Math.abs(Number(choice.value))-1;dir=Number(choice.value)<0?-1:1;grid()}
  function grid(){
  let rows=d.ct.filter(v=>v.label.toLowerCase().includes($('search').value.toLowerCase())&&(!$('gaps').checked||v.gap))
- let cols=['label','frame','screen','elig','yes','done','goal','pct','gap'],val=x=>cols[sort]==='pct'?x.done/x.goal:x[cols[sort]]
+ let val=x=>cols[sort]==='pct'?x.done/x.goal:x[cols[sort]]
  rows.sort((x,y)=>dir*(sort?val(x)-val(y):val(x).localeCompare(val(y))))
- let row=v=>[v.label,...(d.main?[v.frame]:[]),v.screen,v.elig,v.yes,v.done,...(d.main?[v.goal,ratio(v.done,v.goal)+bar(v.done,v.goal),tag(v.gap)]:[])]
+ let row=v=>[v.label,...(d.main?[v.goal]:[]),v.done,...(d.main?[ratio(v.done,v.goal)+bar(v.done,v.goal),tag(v.gap)]:[]),v.open]
  let total={label:'Overall'};for(let k of cols.slice(1))total[k]=sum(d.ct,k)
- $('grid').innerHTML=tbl(['Cadre','Frame','Screened','Eligible','Consented','Submitted','Target','Achievement','Additional required'].map((h,i)=>d.main||![1,6,7,8].includes(i)?'<button data-sort="'+i+'">'+h+' '+(sort===i?(dir>0?'↑':'↓'):'↕')+'</button>':null).filter(Boolean),rows.map(row),row(total))+(rows.length?'':note('No matching cadres.'))
+ choice.innerHTML=cols.map((k,j)=>[1,-1].map(t=>'<option value="'+t*(j+1)+'">'+({label:'Cadre',goal:'Target',done:'Completed surveys',pct:'Achievement',gap:'Additional required',open:'Open invitations'})[k]+(t===1?' ↑':' ↓')+'</option>').join('')).join('')
+ choice.value=String((sort+1)*dir)
+ $('grid').innerHTML=tbl((d.main?['Cadre','Target','Completed surveys','Target achieved','Additional required','Open invitations']:['Cadre','Completed surveys','Open invitations']).map((h,i)=>'<button data-sort="'+i+'">'+h+' '+(sort===i?(dir>0?'↑':'↓'):'↕')+'</button>'),rows.map(row),row(total))+(rows.length?'':note('No matching cadres.'))
  }
  $('grid').onclick=e=>{if(e.target.matches('button')){let i=+e.target.dataset.sort;dir=i===sort?-dir:1;sort=i;grid()}}
  $('search').oninput=$('gaps').onchange=grid;grid()
 }
 function interviews(){
- const k=d.ki
- function row(v){return [v.label,...(d.main?[v.goal]:[]),v.potential,v.yes,ratio(v.ready,v.yes),ratio(v.audio,v.yes),v.no,v.unknown]}
- let total={label:'Overall'}
- for(let key of Object.keys(k[0]).slice(1))total[key]=sum(k,key)
- body.innerHTML=panel('Key informant interview pool',note(d.main?'Interview target: 8 across four categories. Selection is purposive.':'No pretest interview target.')+
- '<div class="strip">'+['Potential informants','Willing to participate','Willing with questionnaire submitted','Audio consent'].map((l,i)=>'<span><strong>'+[total.potential,total.yes,total.ready,total.audio][i]+'</strong>'+l+'</span>').join('')+'</div>'+
- tbl(['Category',...(d.main?['Interview target']:[]),'Potential','Willing','Submitted / willing','Audio yes / willing','Audio no','Audio unknown'],k.map(row),row(total))+
- note('Each person appears in one category. Willingness does not establish selection or interview completion. Interviews are managed outside REDCap.')+
- key('Who is counted?','Potential informants are quantitative consentees assigned a key informant category. Willing participants were approached and gave qualitative consent. Both percentages use willing participants in that category. The registered nurse category covers senior and staff nurses, not ward managers.'))
+ let k=d.ki
+ const block=(labels,keys)=>{const row=v=>[v.label,...keys.map(j=>v[j])];return tbl(['Category',...labels],k.map(row),['Overall',...keys.map(j=>sum(k,j))])}
+ body.innerHTML=panel('Qualitative recruitment: KII Consent',block(['Potential key informants','Marked for approach','Consented for KII'],['potential','marked','yes'])+note('Each person appears once. Interview consent does not establish interview completion.'))+
+ (d.main?panel('Key informant interviews',note('Interview target: '+sum(k,'goal')+' overall. Completed: '+ratio(sum(k,'done'),sum(k,'goal'))+'.')+
+ block(['Target','Awaiting interview','Interview completed','Declined interview','Unable to complete','Status not recorded'],['goal','waiting','done','declined','unable','blank'])+
+ note('Only eligible records with confirmed consent and a complete quantitative form enter outcome tracking. “Awaiting interview” requires an explicit “Not yet conducted” decision. A blank status is not an appointment.')):
+ note('No interviews are planned during pretest.'))
 }
 function quality(){
- let [s,e,c,i]=d.funnel,w=d.work,r=d.submitted,n=w[1]+w[2]
- body.innerHTML='<div class="split">'+panel('Survey follow-up',tbl(['Status','n/N (%)'],['Invitation pending','Invited, not started','Started, not submitted','Submitted','Follow-up candidates','Three reminders reached','Day 10 review outstanding'].map((v,j)=>[v,ratio(w[j],[c,n,n,c,n,n,n][j])]))+
- note('Pending invitations and submissions use quantitative consent. Other rows use open, invited, unsubmitted records (n = '+n+'). Follow-up indicators can overlap.')+
- key('Follow-up criteria','Candidates have reminder permission, fewer than three reminders and no stop or replacement decision. Day 10 counts invitations at least ten calendar days old without a decision. These counts do not authorise contact.'))+
- panel('Outcome evaluability',note('Each domain uses all '+r+' submitted questionnaires independently.')+tbl(['Domain','Items required','Evaluable','Incomplete','Unknown'],['Knowledge','Attitude','Practice preparedness'].map((v,i)=>[v,[16,8,8][i],ratio(d.ev[i],r),r-d.ev[i]-d.unknown[i],d.unknown[i]]))+
- note('A missing item affects only its own domain. Unknown indicates a missing or invalid item count. Submission does not imply acceptance for analysis.'))+'</div>'+
- panel('Quality flags',note('Flags prompt review, not automatic exclusion. Percentages use submissions with a recorded flag result.')+tbl(['Check','Flagged / assessed','Not assessed'],['Short duration','Identical attitude responses','Conflicting training history'].map((v,i)=>[v,ratio(d.fl[i],d.denom[i]),r-d.denom[i]]))+note('Short duration means less than half the confirmed pretest median. Straight-lining requires eight identical valid attitude responses.'))+
- panel('Records for review',tbl(['Indicator','Count'],['Pending screening decision','Missing or unknown cadre after screening','Missing or contradictory quantitative choice among eligible records','Consent or survey pathway conflict','Submission without an invitation date','Withdrawn','Recruitment closed','Analytical review pending','Disposition not documented at submission','Excluded from analysis','Willing interviewee without audio decision','Unusable invitation date among open invitations','Quantitative consent without category calculation'].map((v,i)=>[v,tag(d.issues[i])]))+note('Checks may overlap. A closed record is not necessarily a withdrawal.'))
+ let w=d.work,n=w[1]+w[2],r=d.submitted
+ const pre=data.phase[0],fmt=t=>Number(t)>0?Math.floor(Math.round(t)/60)+' min '+Math.round(t)%60+' sec':'Not assessed'
+ body.innerHTML=panel('Survey follow-up',tbl(['Status','Count','Reference group'],['Invitation pending','Invited, not started','Started, not submitted','Survey Completed and Submitted','Follow-up candidates','Three reminders reached','Day 10 review outstanding'].map((v,j)=>[v,ratio(w[j],j===0||j===3?d.funnel[2]:n),j===0||j===3?'Quantitative consent':'Open invitations']))+note('Follow-up counts may overlap. Withdrawn and discontinued records are not open.')+key('Follow-up criteria','Candidates permit reminders, have fewer than three reminders and no stop decision. Day 10 review is due ten calendar days after invitation if there is no decision.'))+
+ '<div class="split">'+panel('Outcome evaluability',note('Of '+r+' confirmed submissions, each domain is assessed separately.')+tbl(['Domain','Required items','Evaluable','Incomplete','Unknown'],['Knowledge','Attitude','Practice preparedness'].map((v,i)=>[v,[16,8,8][i],ratio(d.ev[i],r),r-d.ev[i]-d.unknown[i],d.unknown[i]])))+
+ panel('Quality review',tbl(['Check','Flagged / assessed'],['Identical attitude responses','Conflicting training history','Conflicting CPR experience','Short duration'].map((s,i)=>[s,d.denom[i]?ratio(d.fl[i],d.denom[i]):'Not assessed']))+note('Pending analytical review: '+d.issues[7]+'. Flags prompt review, not exclusion.'))+'</div>'+
+ panel('Questionnaire timing',d.main?note('Confirmed pretest median: '+fmt(d.reference)+'. Short-duration threshold: '+(Number(d.reference)>0?'below '+(Number(d.reference)/2)+' seconds':'Not assessed')+'.'):
+ tbl(['Measure','Pretest'],[['Valid durations',pre.valid],['Missing or unusable',pre.submitted-pre.valid],['Median duration',fmt(pre.timing[1])],['Middle 50% of durations',pre.valid?fmt(pre.timing[0])+' to '+fmt(pre.timing[2]):'Not assessed']])+note('Confirm the median after reviewing the pretest. Short-duration checks apply to the main study only.'))+
+ key('Submission checks','Complete status without survey timestamp: '+d.statusOnly+'. Survey timestamp without complete status: '+d.timeOnly+'. Neither counts towards recruitment until reconciled.')
 }
 function draw(){
  d=data.phase[phase]
  document.querySelectorAll('nav button').forEach((b,i)=>{b.setAttribute('aria-pressed',i===tab);b.onclick=()=>{tab=i;draw()}})
- document.querySelectorAll('.phase button').forEach(b=>{b.setAttribute('aria-pressed',+b.dataset.i===phase);b.onclick=()=>{phase=+b.dataset.i;draw()}})
+ document.querySelectorAll('.phase button').forEach(b=>{b.setAttribute('aria-pressed',+b.dataset.i===phase);b.onclick=()=>{phase=+b.dataset.i;sort=0;draw()}})
  $('time').innerHTML='<b>'+(data.source==='demo'?'Simulated data':'REDCap')+' · '+(phase?'Main study':'Pretest')+'</b><br>Last refreshed: '+data.stamp
- if(data.source!=='demo')$('test').hidden=true
+ if(data.source==='test')$('test').textContent='Demonstration — REDCap test records'
+ if(data.source==='live')$('test').textContent='REDCap · Private review'
  ;[overview,targets,interviews,quality][tab]()
 }
 draw()
